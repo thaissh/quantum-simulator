@@ -26,6 +26,15 @@ u_{10} & u_{11} \end{bmatrix}$$
 3. **Born's Rule:**
    $$P(\vert{}i\rangle) = \vert{}\alpha_i\vert{}^2 = \text{Re}(\alpha_i)^2 + \text{Im}(\alpha_i)^2$$
 
+**Creating a Bell State ($$\vert{}\Phi^+\rangle$$)**
+
+Prepare a 2-qubit register in $$\vert{}00\rangle$$ and entangle it into $$\frac{1}{\sqrt{2}}(\vert{}00\rangle + \vert{}11\rangle)$$:
+
+1. Enter 2 when prompted for the number of qubits (initializes $$\vert{}00\rangle$$).
+2. Select 1 (Apply Hadamard (H) gate) and target qubit 0 to create $$\frac{1}{\sqrt{2}}(\vert{}00\rangle + \vert{}10\rangle$$).
+3. Select 4 (Apply CNOT gate (Entanglement)), set control qubit to 0, and target qubit to 1.
+4. Select 5 (Show current state vector) to verify |00> and |11> each have 50% probability (0.707107 amplitude).
+
 ## Quick Start
 You only need a modern C++ compiler supporting C++17 (`clang++` or `g++`). No heavy external dependencies required!
 
